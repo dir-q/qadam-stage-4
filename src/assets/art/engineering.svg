@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+ <defs>
+ <linearGradient id="r" x2=".8" y2=".9"><stop stop-color="#a0eafe"/><stop offset=".55" stop-color="#4ca3ed"/><stop offset="1" stop-color="#4557c5"/></linearGradient>
+ <g id="gear">
+ <g id="pair"><rect x="70" y="14" width="22" height="132" rx="6"/><rect x="15" y="69" width="132" height="22" rx="6"/></g>
+ <use href="#pair" transform="rotate(45 81 80)"/><circle cx="81" cy="80" r="52"/></g>
+ </defs>
+ <ellipse cx="76" cy="139" rx="56" ry="10" opacity=".07"/>
+ <g transform="rotate(12 80 80) translate(3 0) scale(.93 1)">
+ <use href="#gear" x="-7" y="5" fill="#35429b"/><use href="#gear" fill="url(#r)"/>
+ <circle cx="81" cy="80" r="36" fill="#393c96"/><circle cx="81" cy="80" r="29" fill="#fcb647"/>
+ <circle cx="83" cy="77" r="21" fill="#ffe594"/><path d="m70 78 10 10 17-20" stroke="#99502e" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

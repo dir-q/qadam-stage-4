@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+ <defs>
+ <linearGradient id="a" x2=".72" y2="1"><stop stop-color="#ffafa3"/><stop offset="1" stop-color="#d54987"/></linearGradient>
+ <linearGradient id="b" x2=".7" y2=".9"><stop stop-color="#c8c1ff"/><stop offset="1" stop-color="#6453cb"/></linearGradient>
+ <linearGradient id="p"><stop stop-color="#e7defa"/><stop offset=".6" stop-color="#fff"/><stop offset="1" stop-color="#f6e1dc"/></linearGradient>
+ <g id="book"><path d="M16 54Q10 46 19 41L84 15Q89 12 95 15L148 38V65L77 94Q73 96 67 93L18 71Q11 69 16 54" />
+ <path d="M76 70L146 42V60L76 89Q67 82 76 70" fill="url(#p)"/>
+ <path d="m18 44 56 24 72-29" fill="none" stroke="white" opacity=".38" stroke-width="3"/>
+ <path d="M32 59 53 68" stroke="#ffe198" stroke-width="5" stroke-linecap="round"/></g></defs>
+ <ellipse cx="78" cy="128" rx="65" ry="12" opacity=".08"/>
+ <use href="#book" fill="url(#b)" transform="translate(-4 43)"/>
+ <use href="#book" fill="url(#a)" transform="translate(0 14)"/>
+ <path d="m102 78 12-5v26l-7-3-6 8z" fill="#ffb333"/>
+ <path d="m53 46 31-12 24 10-30 12z" fill="#ffe9c6"/>
+</svg>

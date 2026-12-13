@@ -1,0 +1,524 @@
+/* Продолжаем типографику и палитру каталога. */
+.workspace-nav {
+  display: flex;
+  gap: 0.45rem;
+  margin: 1.5rem 0 1rem;
+  border-bottom: 1px solid #dcdfee;
+}
+.workspace-nav a,
+.career-kicker,
+.career-panel h2,
+.career-meta,
+.career-tags {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+.workspace-nav a {
+  padding: 0.8rem 1.1rem;
+  border-bottom: 3px solid transparent;
+  font-weight: 650;
+  color: #535c75;
+  line-height: 1.24;
+  min-height: 50px;
+  text-align: center;
+  justify-content: center;
+}
+.workspace-nav a[aria-current] {
+  border-color: #4b42dc;
+  color: #4438c6;
+}
+.workspace-nav a:hover {
+  background: #eeedff;
+  border-radius: 12px 12px 0 0;
+}
+.work-page > .work-mode {
+  background: transparent;
+  padding: 0;
+  margin: 1.15rem 0;
+  color: #535c75;
+  gap: 0.55rem;
+}
+.work-page > .work-mode svg {
+  color: #087b6b;
+}
+.career-next {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: clamp(1.25rem, 3vw, 2.2rem);
+  border-radius: 24px;
+  background: #e8e8ff;
+  color: #201e5d;
+  gap: 1.5rem;
+}
+.career-next > div {
+  min-width: 0;
+}
+.career-next > .object-art {
+  width: clamp(100px, 18vw, 180px);
+  height: auto;
+  object-fit: contain;
+}
+.career-next > svg {
+  color: #5d53d8;
+  margin: 0 4%;
+}
+.career-kicker {
+  font-weight: 750;
+  color: #4438c6;
+  font-size: 0.91rem;
+}
+.shell .career-next h2 {
+  font-size: clamp(1.28rem, 2.3vw, 1.93rem);
+  line-height: 1.2;
+  max-width: 34ch;
+  letter-spacing: -0.035em;
+  margin: 0.55rem 0;
+}
+.career-next p,
+.career-preview {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  color: #4a5070;
+  line-height: 1.55;
+}
+.career-preview {
+  font-size: 0.88rem;
+  margin-top: 0.4rem;
+  font-weight: 500;
+}
+.career-next .btn {
+  margin-top: 1.15rem;
+  min-height: 46px;
+}
+.shell .career-group > h2,
+.shell .career-panel h2 {
+  font-size: 1.18rem;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.9rem;
+  font-weight: 750;
+}
+.shell .career-group > h2 {
+  margin-top: 2rem;
+}
+.career-panel h2 svg {
+  color: #4b42dc;
+  width: 21px;
+}
+.career-grid {
+  display: grid;
+  gap: 1.15rem;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.18fr);
+  align-items: stretch;
+}
+.career-panel {
+  min-width: 0;
+  background: white;
+  padding: clamp(1.15rem, 2.75vw, 1.7rem);
+  border: 1px solid #e3e6f0;
+  border-radius: 22px;
+  box-shadow: 0 3px 12px #151a3a04;
+}
+.career-panel.wide {
+  grid-column: 1/-1;
+}
+.career-panel p,
+.passport-disclaimer {
+  color: #535c75;
+  line-height: 1.58;
+  font-size: 0.94rem;
+}
+.career-panel h3 {
+  font-weight: 700;
+  margin: 0.8rem 0 0.4rem;
+}
+.career-advice {
+  margin-top: 1rem;
+  border-radius: 14px;
+  background: #eefaf7;
+  padding: 1rem;
+  color: #164b45;
+}
+.career-advice blockquote {
+  margin: 0.35rem 0 0.65rem;
+  white-space: pre-wrap;
+}
+.career-tags,
+.career-meta {
+  flex-wrap: wrap;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.career-tags span,
+.career-amount {
+  background: #f0f1ff;
+  color: #433bb7;
+  border-radius: 9px;
+  padding: 0.38rem 0.65rem;
+}
+.career-tags.mint span,
+.career-amount {
+  background: #e4f8f2;
+  color: #066859;
+}
+.career-panel .work-link {
+  justify-content: flex-start;
+  text-align: left;
+}
+.career-path a {
+  display: grid;
+  align-items: start;
+  grid-template-columns: 2rem minmax(0, 1fr) auto;
+  gap: 0.8rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid #e9ecf6;
+}
+.career-path a > svg {
+  color: #4b42dc;
+  margin-top: 0.4rem;
+}
+.career-path a:hover strong {
+  color: #4b42dc;
+  text-decoration: underline;
+}
+.career-path p {
+  font-size: 0.86rem;
+  margin: 0.28rem 0 0.55rem;
+}
+.career-number {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #4b42dc;
+  background: #eeefff;
+  font-weight: 750;
+}
+.career-meta {
+  color: #535c75;
+  gap: 0.4rem 0.7rem;
+}
+.career-subjects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(235px, 100%), 1fr));
+  gap: 1rem;
+}
+.career-subjects > div {
+  background: #f6f7fc;
+  border-radius: 16px;
+  padding: 1.15rem;
+}
+.career-source {
+  margin-top: 1rem;
+}
+.career-source p {
+  font-size: 0.86rem;
+}
+.passport-disclaimer {
+  margin-bottom: 1.15rem;
+  background: white;
+  padding: 0.85rem 1rem;
+  border-left: 4px solid #0b8c81;
+  border-radius: 0 12px 12px 0;
+}
+.career-panel summary {
+  font-size: 1rem;
+  padding: 0.85rem 0;
+  gap: 0.7rem;
+  min-height: 48px;
+}
+.career-panel summary::after {
+  content: '+';
+  font-size: 1.3rem;
+  color: #4b42dc;
+}
+.career-panel details[open] summary::after {
+  content: '−';
+}
+.career-panel summary > span:first-child {
+  flex: 1;
+  min-width: 0;
+}
+.career-panel summary small {
+  display: block;
+  color: #535c75;
+  font-weight: 500;
+  font-size: 0.84rem;
+  margin-bottom: 0.25rem;
+}
+.career-panel details > a {
+  margin-bottom: 0.5rem;
+}
+.career-panel[data-evidence='verified'] h2 svg {
+  color: #087b6b;
+}
+.skill-confirm {
+  margin: 1.15rem 0;
+  border-radius: 14px;
+  background: #f5f6ff;
+  padding: 1rem;
+}
+.skill-confirm legend {
+  font-weight: 700;
+  background: #f5f6ff;
+  border-radius: 10px;
+  padding: 0.3rem 0.65rem;
+}
+.work-form .skill-confirm label {
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.6rem;
+  margin: 0;
+  min-height: 44px;
+  cursor: pointer;
+}
+.skill-confirm input {
+  width: 1.25rem;
+  height: 1.25rem;
+  accent-color: #4b42dc;
+}
+.work-toast {
+  bottom: calc(1rem + env(safe-area-inset-bottom));
+}
+.work-empty p {
+  max-width: 45ch;
+  line-height: 1.65;
+}
+.work-page .work-flag {
+  overflow-wrap: anywhere;
+}
+.work-page .work-meter progress {
+  max-width: 100%;
+}
+.work-page .work-row > div,
+.work-page .work-list,
+.work-page .work-row,
+.work-page .work-meta {
+  min-width: 0;
+}
+.work-page .work-mode button {
+  min-height: 44px;
+}
+.work-login input,
+.work-field {
+  scroll-margin-block: 6rem;
+}
+.nav-links.expanded {
+  max-height: calc(100vh - var(--bar));
+  overflow-y: auto;
+}
+.trial-category .demo-text {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 800px) {
+  .career-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.85rem;
+  }
+  .workspace-nav a {
+    flex: 1;
+    padding: 0.7rem 0.6rem;
+  }
+  .work-editor .work-dots button {
+    width: 44px;
+    height: 44px;
+  }
+  .career-panel.wide {
+    grid-column: 1;
+  }
+}
+@media (max-width: 600px) {
+  .workspace-nav {
+    gap: 0.15rem;
+    margin-top: 1rem;
+  }
+  .workspace-nav a {
+    flex-direction: column;
+    min-width: 0;
+    gap: 0.38rem;
+    font-size: 0.87rem;
+    padding: 0.65rem 0.25rem;
+  }
+  .career-next {
+    position: relative;
+    display: block;
+  }
+  .career-next > .object-art,
+  .career-next > svg {
+    position: absolute;
+    right: 12px;
+    top: 9px;
+    width: 48px;
+    height: 48px;
+    margin: 0;
+  }
+  .career-next .career-kicker {
+    margin-right: 46px;
+  }
+  .career-next .btn {
+    width: 100%;
+  }
+  .shell .career-next h2 {
+    margin-top: 1.1rem;
+  }
+  .career-review summary {
+    display: grid;
+    grid-template-columns: 1fr auto;
+  }
+  .career-review summary > span.work-flag {
+    grid-row: 2;
+    justify-self: start;
+  }
+  .career-review summary::after {
+    grid-column: 2;
+    grid-row: 1/3;
+  }
+  .work-page > .work-bar {
+    gap: 0.25rem 0.65rem;
+  }
+  .work-page > .work-bar h1 {
+    font-size: 1.72rem;
+  }
+  .work-page > .work-mode {
+    gap: 0.45rem;
+    margin-block: 0.8rem;
+    font-size: 0.85rem;
+  }
+  .work-page .work-stats {
+    gap: 0.5rem;
+    margin-top: 1rem;
+  }
+  .work-page .work-row {
+    padding: 0.9rem;
+    gap: 0.65rem;
+  }
+  .work-page .work-row .work-meter div {
+    font-size: 0.83rem;
+  }
+  .work-page .work-stats dd {
+    font-size: 1.6rem;
+  }
+  .career-meta .score-badge {
+    font-size: 0.85rem;
+  }
+  .work-send .btn {
+    padding-inline: 0.7rem;
+  }
+  .work-editor .work-dots button {
+    width: 41px;
+    min-width: 40px;
+  }
+  .brief-nav a,
+  .brief-nav button {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  .brief-nav {
+    row-gap: 0;
+  }
+  .work-page .work-tabs {
+    gap: 0.5rem;
+  }
+  .work-page .work-tabs button {
+    font-size: 0.86rem;
+  }
+  .work-page > .work-bar .work-link {
+    justify-content: flex-start;
+  }
+  .work-field {
+    font-size: 16px;
+  }
+}
+@media (max-width: 380px) {
+  .workspace-nav a {
+    font-size: 0.81rem;
+    padding-inline: 1px;
+  }
+  .career-path a {
+    grid-template-columns: 1.8rem minmax(0, 1fr) auto;
+    gap: 0.45rem;
+  }
+  .career-number {
+    width: 1.8rem;
+    height: 1.8rem;
+  }
+  .work-page .work-stats > div {
+    padding: 0.55rem;
+  }
+  .work-page .work-stats dt {
+    font-size: 0.75rem;
+  }
+  .work-page .work-stats {
+    grid-template-columns: 1fr 1fr;
+  }
+  .header-actions {
+    gap: 0.16rem;
+  }
+  .languages button {
+    padding-inline: 0.2rem;
+    font-size: 0.78rem;
+    min-height: 36px;
+  }
+  .work-editor .work-dots button {
+    min-width: 36px;
+    width: 38px;
+  }
+}
+@media (max-width: 600px) {
+  .work-page .work-row h2,
+  .career-next h2,
+  .career-panel h2,
+  .career-panel h3 {
+    hyphens: auto;
+    overflow-wrap: anywhere;
+  }
+  .work-page .work-login {
+    padding: 1.15rem;
+  }
+  .work-page .work-login h2 {
+    font-size: 1.25rem;
+  }
+  .work-page .work-step .work-bar {
+    gap: 0.45rem;
+  }
+  .work-toast {
+    max-width: calc(100vw - 32px);
+  }
+  .work-page .work-tabs button {
+    flex: auto;
+  }
+  .brief-banner .test-label {
+    overflow-wrap: anywhere;
+    white-space: normal;
+  }
+  .work-stats dt {
+    hyphens: auto;
+  }
+  .work-page .work-alert {
+    padding: 0.9rem;
+  }
+}
+@media (max-width: 360px) {
+  .header-inner .logo {
+    font-size: 1rem;
+    gap: 0.2rem;
+  }
+  .header-inner .logo img {
+    width: 22px;
+  }
+  .header-inner .demo {
+    font-size: 0.68rem;
+    padding-inline: 0.25rem;
+  }
+  .header-inner .languages {
+    padding-inline: 0;
+  }
+}
